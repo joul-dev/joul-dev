@@ -11,4 +11,5 @@ Most of my code lives in my company's org → [**@Publikey**](https://github.com
 - 🔧 [Runqy](https://github.com/Publikey/runqy) — open-source Go task queue powering it all ([runqy.com](https://runqy.com))
 
 **Writing** → [joul.dev](https://joul.dev)
-- [I translated my app into Chinese. I don't speak Chinese.](lien-article)
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
